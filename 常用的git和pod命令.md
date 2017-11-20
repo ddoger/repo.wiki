@@ -1,5 +1,5 @@
-pod:
-
+### pod:
+<pre>
 创建工程：
 pod lib create HDDemo
 
@@ -17,9 +17,11 @@ pod lib lint 或 pod spec lint :首先要检测Podspec的正确性
 pod lib lint不会连接网络,而是检查文件格式
 pod spec lint 会读取线上的repo并检查相应的tag
 pod repo push SPEC_REPO *.podspec --verbose 发布po
+</pre>
 
-git:
+### git:
 
+<pre>
 本地分枝:
 git tag -a 1.0.0 -m "1.0.0"
 
@@ -32,3 +34,4 @@ git tag -d 1.0.0
 
 远程删除分枝:
 git push origin :1.0.0
+</pre>
