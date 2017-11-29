@@ -17,7 +17,8 @@ pod lib lint 或 pod spec lint :首先要检测Podspec的正确性
 pod lib lint不会连接网络,而是检查文件格式
 pod spec lint 会读取线上的repo并检查相应的tag
 pod repo add [Private Repo Name] [GitHub HTTPS clone URL]
-pod repo push SPEC_REPO *.podspec --verbose 发布po
+pod trunk push SPEC_REPO.podspec 发布新的rpo
+pod repo push SPEC_REPO *.podspec --verbose 
 
 pod使用中的坑:
 http://www.jianshu.com/p/1e5927eeb341
