@@ -41,4 +41,12 @@ git tag -d 1.0.0
 远程删除分枝:
 git push origin :1.0.0
 
+放弃本地修改，直接覆盖之：
+git reset --hard
+git pull
+
+切换分枝：
+git checkout master
+
+
 </pre>
