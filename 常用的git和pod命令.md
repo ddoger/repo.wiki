@@ -25,7 +25,7 @@ pod repo push SPEC_REPO *.podspec --verbose 发布po
 本地分枝:
 git tag -a 1.0.0 -m "1.0.0"
 
-分枝上次:
+分枝上传:
 git push origin 1.0.0
 git push origin --tag
 
@@ -34,4 +34,7 @@ git tag -d 1.0.0
 
 远程删除分枝:
 git push origin :1.0.0
+
+pod使用中的坑
+http://www.jianshu.com/p/1e5927eeb341
 </pre>
