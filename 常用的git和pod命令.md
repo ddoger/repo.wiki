@@ -35,6 +35,6 @@ git tag -d 1.0.0
 远程删除分枝:
 git push origin :1.0.0
 
-pod使用中的坑
+pod使用中的坑:
 http://www.jianshu.com/p/1e5927eeb341
 </pre>
